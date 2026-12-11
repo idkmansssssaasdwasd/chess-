@@ -1,0 +1,64 @@
+# Bots for /chessmatch. Add, remove or rename freely - then restart the server.
+#   name:        display name (put any name you like here)
+#   depth:       how many moves ahead it searches (1-4; 4 can take a couple of seconds)
+#   margin:      centipawns it will "give away" by picking a near-best move (higher = weaker, more human)
+#   blunder:     % chance per move of a completely random move
+#   rating:      shown in the menu only (rough guess, not a real Elo)
+#   icon:        any item name for the menu
+bots:
+  pawnie:
+    name: Pawnie
+    icon: WHITE_CANDLE
+    depth: 1
+    margin: 400
+    blunder: 40
+    rating: 400
+    description: Just learned how the pieces move.
+  cozy_knight:
+    name: Cozy Knight
+    icon: WHITE_BANNER
+    depth: 1
+    margin: 120
+    blunder: 12
+    rating: 800
+    description: Friendly, forgetful, hangs pieces.
+  rook_lobster:
+    name: Rook Lobster
+    icon: COOKED_COD
+    depth: 2
+    margin: 60
+    blunder: 5
+    rating: 1100
+    description: Grabs material, misses tactics.
+  bishop_barbara:
+    name: Bishop Barbara
+    icon: WHITE_BED
+    depth: 2
+    margin: 15
+    blunder: 0
+    rating: 1400
+    description: Solid club player.
+  quinn:
+    name: Queen's Gambit Quinn
+    icon: WHITE_SHULKER_BOX
+    depth: 3
+    margin: 20
+    blunder: 0
+    rating: 1700
+    description: Sees short tactics, plays sharp.
+  glitch:
+    name: Grandmaster Glitch
+    icon: ENDER_EYE
+    depth: 3
+    margin: 0
+    blunder: 0
+    rating: 2000
+    description: Rarely makes a free mistake.
+  deep_gloop:
+    name: Deep Gloop
+    icon: NETHER_STAR
+    depth: 4
+    margin: 0
+    blunder: 0
+    rating: 2300
+    description: Strongest bot. Thinks the longest.

@@ -1,0 +1,24 @@
+name: ChessDuel
+version: '${version}'
+main: dev.chessduel.ChessDuelPlugin
+api-version: '26.3'
+description: Chess duels with invites, clocks, rankings and spectating.
+commands:
+  chessduel:
+    description: Challenge a player to a chess match
+    usage: /chessduel <player> [mode]
+  chessmatch:
+    description: Play a chess match against a bot
+    usage: /chessmatch [bot] [mode]
+  chessinvite:
+    description: Accept or deny a chess invite (used by the clickable buttons)
+    usage: /chessinvite <accept|deny> <id>
+  chessrankings:
+    description: Show the chess leaderboard
+    usage: /chessrankings [page]
+  spectatechessmatch:
+    description: Watch an ongoing chess match
+    usage: /spectatechessmatch
+  chessboard:
+    description: Reopen the board of your running match
+    usage: /chessboard
